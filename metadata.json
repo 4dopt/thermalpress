@@ -1,0 +1,6 @@
+{
+  "name": "Thermal Receipt Designer",
+  "description": "An interactive thermal printer receipt, ticket, and pass designer with drag-and-drop layouts, custom logos, barcodes, ESC/POS commands exporter, and WebUSB/WebBluetooth printing simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
